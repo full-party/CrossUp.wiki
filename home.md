@@ -1,2 +1,2 @@
-[画面構成](page)
-[開発Tips](page)
+* [画面構成](page)
+* [開発Tips](page)
