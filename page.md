@@ -7,9 +7,9 @@
 - [コンボ詳細画面](page_comboDetail)
 - [コンボ修正画面](page_comboEdit)
 - [設定画面](page_userEdit)
-- [ID修正画面](page_userIDEdit)
-- [メールアドレス修正画面](page_mailAddressEdit)
-- [パスワード修正画面](page_passwordEdit)
+- [ID変更画面](page_userIDEdit)
+- [メールアドレス変更画面](page_mailAddressEdit)
+- [パスワード変更画面](page_passwordEdit)
 - [退会画面](page_userDelete)
 
 
