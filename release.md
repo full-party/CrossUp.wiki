@@ -9,16 +9,17 @@ masterマージをトリガーとして自動リリースされるので、ソ�
 
 ```
 brew install heroku/brew/heroku
+heroku git:clone -a kakumemo
 ```
 
 ## DBマイグレーション
 ```
 heroku login
-heroku run php artisan migrate
+heroku run php artisan migrate --app kakumemo
 ```
 
 ## マスターデータ更新
 ```
 heroku login
-heroku run php artisan db:seed
+heroku run php artisan db:seed --app kakumemo
 ```
